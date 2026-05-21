@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation -->
+    <string name="content_description_back">Back</string>
+    <string name="content_description_theme">Theme</string>
+
+    <!-- Common UI -->
+    <string name="try_again">Try again</string>
+
+    <!-- Accessibility -->
+    <string name="content_description_loading">Loading</string>
+    <string name="content_description_loading_image">Loading image</string>
+    <string name="content_description_error_animation">Error animation</string>
+    <string name="content_description_choose_animation">Choose an option</string>
+</resources>
